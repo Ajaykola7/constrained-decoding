@@ -20,7 +20,7 @@ training; share of exactly right records; and which fields the trained model get
 Three models answer the same 500 sentences at four temperatures: one saved after 100 training steps, one after 300
 and the fully trained one. *Free* is ordinary sampling; *constrained* allows only tokens that keep the record valid.
 
-Valid records, for people whose names were in training (%):
+Valid records (%), for people whose names were in training except in the last two rows:
 
 | Model | Decoding | Greedy | T = 0.7 | T = 1.0 | T = 1.3 |
 |---|---|---|---|---|---|
@@ -110,6 +110,10 @@ Training took 2.1 minutes on the laptop's GPU, and the evaluation 19 minutes on 
 - **ASCII patterns.**
 - **A small model on a made-up task.** The shares above say how this model behaves, not how a large one would; the
   mechanism is the same.
+- **One training run.** Training again from scratch gives the same picture with different shares. In a second run
+  ([`results/evaluation_second_run.json`](results/evaluation_second_run.json)) the shares of valid and right answers
+  moved by less than four points, except the fully trained model's free answers for names never seen, which were
+  valid 86 to 88% of the time in place of 95 to 99%.
 - **No key-value cache:** each step reads the whole text again, so the speeds are for comparing with and without
   the constraint, not absolute.
 

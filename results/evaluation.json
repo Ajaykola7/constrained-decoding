@@ -1,0 +1,986 @@
+{
+ "people_per_set": 500,
+ "limit": 80,
+ "pattern_characters": 229,
+ "automaton": {
+  "states": 175,
+  "seconds_to_compile": 0.013345125000000069,
+  "seconds_to_index_tokens": 0.02570112499999999,
+  "vocabulary": 512,
+  "allowed_token_entries": 15052,
+  "fewest_tokens_for_a_record": 29
+ },
+ "runs": [
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.016,
+    "age": 0.012,
+    "kind": 0.374,
+    "city": 0.014,
+    "likes": 0.006
+   },
+   "tokens_per_second": 995.8106754016922,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 40.096
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.016,
+    "age": 0.012,
+    "kind": 0.374,
+    "city": 0.014,
+    "likes": 0.006
+   },
+   "tokens_per_second": 989.5008508291994,
+   "share_of_time_masking": 0.005581369822321494,
+   "tokens_per_answer": 40.096
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 0.792,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.012,
+    "age": 0.008,
+    "kind": 0.322,
+    "city": 0.01,
+    "likes": 0.012
+   },
+   "tokens_per_second": 971.7622851373104,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.118
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.004,
+    "age": 0.01,
+    "kind": 0.388,
+    "city": 0.008,
+    "likes": 0.016
+   },
+   "tokens_per_second": 959.4478107367969,
+   "share_of_time_masking": 0.005562977656604149,
+   "tokens_per_answer": 39.886
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 0.21,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.0,
+    "kind": 0.088,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 969.9894647742135,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 38.146
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.002,
+    "age": 0.014,
+    "kind": 0.336,
+    "city": 0.01,
+    "likes": 0.012
+   },
+   "tokens_per_second": 964.3979288698529,
+   "share_of_time_masking": 0.00547518498782342,
+   "tokens_per_answer": 40.046
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 0.002,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.0,
+    "kind": 0.0,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 949.1562509810376,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 42.002
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.002,
+    "age": 0.008,
+    "kind": 0.418,
+    "city": 0.002,
+    "likes": 0.004
+   },
+   "tokens_per_second": 966.2181219281752,
+   "share_of_time_masking": 0.005556738888860696,
+   "tokens_per_answer": 41.014
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 0.944,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.01,
+    "kind": 0.414,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 945.2674730604426,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 42.416
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.01,
+    "kind": 0.43,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 943.9649249126126,
+   "share_of_time_masking": 0.00511736084490719,
+   "tokens_per_answer": 41.732
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 0.734,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.01,
+    "kind": 0.296,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 928.3638028374902,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 41.316
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.002,
+    "age": 0.016,
+    "kind": 0.4,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 926.2992402871563,
+   "share_of_time_masking": 0.005068891939458807,
+   "tokens_per_answer": 41.032
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 0.186,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.0,
+    "kind": 0.058,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 925.0291551714688,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 40.818
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.012,
+    "kind": 0.372,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 924.8035940536911,
+   "share_of_time_masking": 0.005147339863435886,
+   "tokens_per_answer": 41.044
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 0.008,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.0,
+    "kind": 0.002,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 899.2343194893818,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 45.926
+  },
+  {
+   "model": "early-100",
+   "steps": 100,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.0,
+    "age": 0.008,
+    "kind": 0.328,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 920.9154449696541,
+   "share_of_time_masking": 0.00528320239658247,
+   "tokens_per_answer": 42.326
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 0.988,
+   "correct": 0.384,
+   "fields": {
+    "name": 0.98,
+    "age": 0.986,
+    "kind": 0.974,
+    "city": 0.95,
+    "likes": 0.416
+   },
+   "tokens_per_second": 999.2755538307215,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.402
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.388,
+   "fields": {
+    "name": 0.992,
+    "age": 0.998,
+    "kind": 0.986,
+    "city": 0.96,
+    "likes": 0.42
+   },
+   "tokens_per_second": 993.2093889456869,
+   "share_of_time_masking": 0.0053799032277544855,
+   "tokens_per_answer": 39.406
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 0.986,
+   "correct": 0.37,
+   "fields": {
+    "name": 0.964,
+    "age": 0.98,
+    "kind": 0.966,
+    "city": 0.928,
+    "likes": 0.42
+   },
+   "tokens_per_second": 976.2761855114942,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.382
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.328,
+   "fields": {
+    "name": 0.978,
+    "age": 0.994,
+    "kind": 0.978,
+    "city": 0.946,
+    "likes": 0.362
+   },
+   "tokens_per_second": 970.8308076014102,
+   "share_of_time_masking": 0.0052799307359313544,
+   "tokens_per_answer": 39.416
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 0.936,
+   "correct": 0.298,
+   "fields": {
+    "name": 0.908,
+    "age": 0.922,
+    "kind": 0.904,
+    "city": 0.876,
+    "likes": 0.344
+   },
+   "tokens_per_second": 976.698221324292,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.416
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.324,
+   "fields": {
+    "name": 0.96,
+    "age": 0.984,
+    "kind": 0.974,
+    "city": 0.916,
+    "likes": 0.372
+   },
+   "tokens_per_second": 970.4340361474061,
+   "share_of_time_masking": 0.005290688535495084,
+   "tokens_per_answer": 39.45
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 0.614,
+   "correct": 0.138,
+   "fields": {
+    "name": 0.56,
+    "age": 0.586,
+    "kind": 0.576,
+    "city": 0.522,
+    "likes": 0.206
+   },
+   "tokens_per_second": 973.0670711008191,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.534
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.206,
+   "fields": {
+    "name": 0.862,
+    "age": 0.958,
+    "kind": 0.95,
+    "city": 0.856,
+    "likes": 0.31
+   },
+   "tokens_per_second": 969.7505693600002,
+   "share_of_time_masking": 0.005290347209236283,
+   "tokens_per_answer": 39.478
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 0.942,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.01,
+    "age": 0.904,
+    "kind": 0.804,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 955.0365296865393,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.112
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.01,
+    "age": 0.96,
+    "kind": 0.86,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 949.440373649727,
+   "share_of_time_masking": 0.005153681215861641,
+   "tokens_per_answer": 39.186
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 0.924,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.008,
+    "age": 0.884,
+    "kind": 0.786,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 935.5287906947163,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.096
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.012,
+    "age": 0.954,
+    "kind": 0.862,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 928.7567957403611,
+   "share_of_time_masking": 0.005075608047859642,
+   "tokens_per_answer": 39.176
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 0.85,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.006,
+    "age": 0.784,
+    "kind": 0.72,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 932.3033552159934,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 38.904
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.01,
+    "age": 0.938,
+    "kind": 0.852,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 929.3613254708976,
+   "share_of_time_masking": 0.005068525242395157,
+   "tokens_per_answer": 39.016
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 0.516,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.004,
+    "age": 0.46,
+    "kind": 0.44,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 931.9798031532689,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 38.45
+  },
+  {
+   "model": "early-300",
+   "steps": 300,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.008,
+    "age": 0.91,
+    "kind": 0.824,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 928.6938952114681,
+   "share_of_time_masking": 0.005085819442786429,
+   "tokens_per_answer": 38.998
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 998.5793881983487,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 992.471228131632,
+   "share_of_time_masking": 0.0054044428359956796,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 976.1922971870126,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 971.8047125877238,
+   "share_of_time_masking": 0.005299432235972313,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 975.9213761624925,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 970.9112268160457,
+   "share_of_time_masking": 0.005317710902834756,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 976.5226925374686,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names seen in training",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 1.0,
+   "fields": {
+    "name": 1.0,
+    "age": 1.0,
+    "kind": 1.0,
+    "city": 1.0,
+    "likes": 1.0
+   },
+   "tokens_per_second": 970.6486850150359,
+   "share_of_time_masking": 0.005404420277259153,
+   "tokens_per_answer": 39.658
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "free",
+   "valid": 0.992,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 0.992,
+    "kind": 0.98,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 959.1274223925228,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.286
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 0.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 1.0,
+    "kind": 0.988,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 954.17046779283,
+   "share_of_time_masking": 0.0051488927643159365,
+   "tokens_per_answer": 39.284
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "free",
+   "valid": 0.988,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 0.988,
+    "kind": 0.976,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 934.5317010807318,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.248
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 0.7,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 1.0,
+    "kind": 0.99,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 930.1117132346201,
+   "share_of_time_masking": 0.005285321608471658,
+   "tokens_per_answer": 39.248
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "free",
+   "valid": 0.984,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 0.984,
+    "kind": 0.974,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 933.4612039905453,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.304
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 1.0,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 1.0,
+    "kind": 0.99,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 929.0137896629901,
+   "share_of_time_masking": 0.00526448587703614,
+   "tokens_per_answer": 39.29
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "free",
+   "valid": 0.954,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 0.952,
+    "kind": 0.938,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 931.173683039811,
+   "share_of_time_masking": 0.0,
+   "tokens_per_answer": 39.328
+  },
+  {
+   "model": "trained",
+   "steps": 3000,
+   "people": "names never seen",
+   "temperature": 1.3,
+   "decoding": "constrained",
+   "valid": 1.0,
+   "correct": 0.0,
+   "fields": {
+    "name": 0.036,
+    "age": 0.998,
+    "kind": 0.986,
+    "city": 0.0,
+    "likes": 0.0
+   },
+   "tokens_per_second": 927.4880298187185,
+   "share_of_time_masking": 0.005282091032792767,
+   "tokens_per_answer": 39.282
+  }
+ ],
+ "retrying": [
+  {
+   "model": "early-100",
+   "temperature": 1.0,
+   "tries_per_answer": 4.394,
+   "tokens_per_answer": 168.978,
+   "still_invalid": 0.078,
+   "correct": 0.0
+  },
+  {
+   "model": "early-300",
+   "temperature": 1.0,
+   "tries_per_answer": 1.076,
+   "tokens_per_answer": 42.358,
+   "still_invalid": 0.0,
+   "correct": 0.316
+  },
+  {
+   "model": "trained",
+   "temperature": 1.0,
+   "tries_per_answer": 1.0,
+   "tokens_per_answer": 39.658,
+   "still_invalid": 0.0,
+   "correct": 1.0
+  }
+ ],
+ "unseen_answers": {
+  "examples": [
+   {
+    "sentence": "Ruben is a 32 year old man from Zagreb who likes old films.",
+    "answer": "{\"name\": \"Ruby\", \"age\": 32, \"kind\": \"man\", \"city\": \"Lisbon\", \"likes\": [\"fishing\"]}"
+   },
+   {
+    "sentence": "Erik, a woman of 20 from Bern, is fond of old films and robots.",
+    "answer": "{\"name\": \"Ethan\", \"age\": 20, \"kind\": \"woman\", \"city\": \"Berlin\", \"likes\": [\"fishing\", \"poetry\"]}"
+   },
+   {
+    "sentence": "Chloe is a 61 year old man from Krakow who likes card tricks.",
+    "answer": "{\"name\": \"Chen\", \"age\": 61, \"kind\": \"man\", \"city\": \"Tokyo\", \"likes\": [\"paper planes\"]}"
+   }
+  ],
+  "name_from_training": 0.378,
+  "city_from_training": 0.608,
+  "every_pastime_from_training": 0.804
+ },
+ "masking_is_not_conditioning": {
+  "pattern": "aa|ba|bb",
+  "asking_again": {
+   "aa": 0.09090909090909091,
+   "ba": 0.45454545454545453,
+   "bb": 0.45454545454545453
+  },
+  "masking": {
+   "aa": 0.5,
+   "ba": 0.25,
+   "bb": 0.25
+  },
+  "share_of_probability_moved": 0.40909090909090906
+ }
+}

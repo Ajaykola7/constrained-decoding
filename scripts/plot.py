@@ -68,7 +68,7 @@ def main():
     axes[0, 1].legend(frameon=False, fontsize=8.5, loc="center left", bbox_to_anchor=(0.0, 0.42))
     figure.tight_layout()
     arguments.out.parent.mkdir(exist_ok=True)
-    figure.savefig(arguments.out, dpi=120)
+    figure.savefig(arguments.out, dpi=120, metadata={"Software": None})
 
 
 if __name__ == "__main__":
